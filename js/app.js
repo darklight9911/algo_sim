@@ -48,10 +48,15 @@
     'Local Search': 'Keep only the current state(s) and move to neighbours. The path does not matter, only the final state (e.g. 8-queens).',
     'CPU Scheduling': 'The short-term scheduler picks which ready process gets the CPU next. Watch the ready queue and the Gantt chart, and compare waiting times.',
     'Processes': 'How processes are created and terminated: fork(), exec(), wait(), zombies and orphans.',
+    'Process Synchronization': 'Processes that share data need rules. Race conditions, semaphores, producer-consumer and the dining philosophers.',
+    'Deadlock': 'Processes waiting for each other forever. Avoid it with the Banker\'s algorithm, or detect it with a matrix or a wait-for graph.',
+    'Memory Management': 'Where in memory does a job go, and how are logical addresses turned into physical ones?',
+    'Virtual Memory': 'Run programs bigger than memory: demand paging, page faults and page-replacement algorithms.',
+    'Disk Scheduling': 'Order the disk requests to cut head movement: FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK.',
   };
   const PARENT_INTRO = {
     'Artificial Intelligence': 'CSE 411 · Topics 3 &amp; 4: solving problems by searching, informed search and local search.',
-    'Operating Systems': 'Chapters 3 &amp; 6: processes and CPU scheduling, with the examples from the slides.',
+    'Operating Systems': 'Processes, CPU scheduling, synchronization, deadlock, memory, virtual memory and disk scheduling, with the examples from the slides.',
   };
 
   const AI_TABLE = `
